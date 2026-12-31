@@ -1,6 +1,6 @@
 {
  "url": "https://conteiner10.com.br",
- "atualizado": "2026-12-28T07:02:08-03:00",
+ "atualizado": "2026-12-31T07:02:08-03:00",
  "medicoes": [
   {
    "data": "2026-10-07",
@@ -1188,6 +1188,66 @@
      "Maior perda: TBT (238 ms a mais)."
     ],
     "resumo": "No celular a nota ficou estável em 60. O Speed Index piorou. No computador a nota caiu de 69 para 60 (-9). O TBT piorou."
+   }
+  },
+  {
+   "data": "2026-12-31",
+   "hora": "07:02",
+   "mobile": {
+    "nota": 60,
+    "fcp_s": 1.06,
+    "lcp_s": 9.09,
+    "tbt_ms": 320,
+    "cls": 0.049,
+    "si_s": 8.26,
+    "campo": {
+     "categoria": "AVERAGE",
+     "lcp_s": 3.7,
+     "cls": 0.21,
+     "inp_ms": 302
+    },
+    "oportunidades": [
+     {
+      "titulo": "Reduza o tempo de resposta inicial do servidor",
+      "economia_s": 0.63
+     }
+    ]
+   },
+   "desktop": {
+    "nota": 74,
+    "fcp_s": 0.29,
+    "lcp_s": 1.69,
+    "tbt_ms": 335,
+    "cls": 0.001,
+    "si_s": 2.23,
+    "campo": null,
+    "oportunidades": [
+     {
+      "titulo": "O tempo de resposta inicial do servidor foi curto",
+      "economia_s": 0.41
+     }
+    ]
+   },
+   "analise": {
+    "mobile": [
+     "A nota ficou estável: 60 para 60.",
+     "O LCP ficou estável (9,1 s).",
+     "O FCP ficou estável (1,1 s).",
+     "O Speed Index melhorou: de 9,8 s para 8,3 s.",
+     "O TBT ficou estável (320 ms).",
+     "O CLS ficou estável (0,049).",
+     "Maior ganho: Speed Index (1,5 s a menos)."
+    ],
+    "desktop": [
+     "A nota subiu de 60 para 74 (+14).",
+     "O LCP ficou estável (1,7 s).",
+     "O FCP ficou estável (0,3 s).",
+     "O Speed Index melhorou: de 2,9 s para 2,2 s.",
+     "O TBT melhorou: de 672 ms para 335 ms.",
+     "O CLS melhorou: de 0,032 para 0,001.",
+     "Maior ganho: TBT (337 ms a menos)."
+    ],
+    "resumo": "No celular a nota ficou estável em 60. O Speed Index caiu 1,5 s. No computador a nota subiu de 60 para 74 (+14). O TBT caiu 337 ms."
    }
   }
  ]
